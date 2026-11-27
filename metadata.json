@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Nine — 3D Tabletop Mini-Golf",
+  "description": "A tactile 3D tabletop mini-golf game across nine handcrafted architectural wood-and-felt diorama holes with ramps, moving brass bumpers, slingshot aiming, par tracking, and hole-in-one particle bursts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
